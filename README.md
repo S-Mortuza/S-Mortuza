@@ -30,7 +30,9 @@ I led system design for a team-built IDE that combines real-time editing over We
 
 ### Smart Health Guide · Applied machine learning
 
-An academic Flask application that uses an XGBoost pipeline to classify obesity categories from body measurements and lifestyle data. The interface shows the probability for each category and keeps a history of assessments.
+Completed academic project built with Flask and XGBoost. The app estimates obesity categories from body measurements and lifestyle data, displays class probabilities, and lets users revisit past assessments.
+
+[View the Smart Health Guide repository](https://github.com/S-Mortuza/Smart-Health-Guide)
 
 ## Current research
 
