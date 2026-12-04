@@ -28,6 +28,12 @@ I led system design for a team-built IDE that combines real-time editing over We
 
 [Repository and architecture](https://github.com/S-Mortuza/SouthStack-IDE)
 
+### Smart Health Guide · Applied machine learning
+
+An academic Flask application that uses an XGBoost pipeline to classify obesity categories from body measurements and lifestyle data. The interface shows the probability for each category and keeps a history of assessments.
+
 ## Current research
 
 For my undergraduate thesis, *Clearing the Way without V2X*, our three-person team is studying how an ambulance can identify a specific driver in dense traffic and give an unambiguous instruction in Bangla. Our pilot includes 77 videos from 15 areas of Dhaka, with 150 frames annotated in CVAT.
+
+**BD-DriveIntent** is a team project I’ve worked on involving dashcam video from Bangladesh. We’re studying how to identify which road user, such as a pedestrian or rickshaw, might create a risk in the next few seconds.
