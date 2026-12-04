@@ -1,89 +1,33 @@
-# <p align="center">⚡ Systems & Intelligence | Mortuza ⚡</p>
+# Sayeed Mortuza
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/render?type=soft&color=auto&height=250&section=header&text=Hello,%20I'm%20Mortuza&fontSize=70&animation=fadeIn&fontAlignY=38" width="100%" />
-</p>
+I’m a Computer Science and Engineering undergraduate at North South University in Dhaka. I work on computer vision and NLP for Bangla: detecting manipulated media, reading the layout of photographed documents, and tracing generated summaries back to their sources.
 
-<p align="center">
-  <a href="https://github.com/S-Mortuza">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=A9FE&center=true&vCenter=true&width=435&lines=Computer+Science+Engineer;Machine+Learning+Specialist;Algorithm+Optimizer;Database+Architect" alt="Typing SVG" />
-  </a>
-</p>
+Open to internships and graduate roles in applied machine learning and software engineering. [LinkedIn](https://www.linkedin.com/in/sayeed-mortuza-0083b4312/)
 
----
+## Selected work
 
-### 🚀 Professional Summary
-I am a **Computer Science & Engineering** student dedicated to building high-performance systems and interpretable AI. My work bridges the gap between complex algorithmic efficiency and user-centric software design.
+### Satyajachai · Multimodal deepfake detection
 
-- 🔭 **Current Focus:** Architecting robust relational database systems and backend optimizations.
-- 🧠 **Technical Core:** Deep interest in **Explainable AI (XAI)** using LIME/SHAP and Ensemble Learning.
-- 🏗️ **Key Project:** Developing a full-scale *Pet Adoption & Veterinary Care System*.
-- ⚡ **Philosophy:** "Efficiency is not just about speed; it's about making every line of code count."
+For our senior design project, a teammate and I retrained two EfficientNet face-swap detectors (B7 and B4) and an NPR image detector. Our team integrated visual and audio analysis into a prototype that flags suspicious segments and explains its findings in Bangla.
 
----
+[Project code](https://github.com/NSU-CSE499-Research/CSE499-Senior-Design/tree/main/satyajachai) · [Face-analysis implementation](https://github.com/NSU-CSE499-Research/CSE499-Senior-Design/blob/main/satyajachai/engine/faces.py)
 
-### 💻 Technical Ecosystem
+### BongoScan AI · Bengali document layout analysis
 
-<table align="center">
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++" />
-      <br />C++
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python" />
-      <br />Python
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL" />
-      <br />MySQL
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" />
-      <br />Git
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux" />
-      <br />Linux
-    </td>
-  </tr>
-</table>
+Our team compared three YOLOv8 configurations on 91 held-out pages under 21 simulated camera conditions. The YOLOv8s model trained on clean images scored **0.555 mAP@0.5 on clean pages** and **0.502 averaged across corruptions**. Training with synthetic noise reduced the relative performance drop, but the clean-trained model still had the highest average score.
 
----
+[Project and setup](https://github.com/S-Mortuza/BongoScan-AI) · [Experiment results](https://github.com/S-Mortuza/BongoScan-AI/blob/main/results/demo/summary.json) · [Low-light prediction example](https://github.com/S-Mortuza/BongoScan-AI/blob/main/assets/comparisons/low_light_strong.jpg)
 
-### 🏆 Engineering Metrics
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=S-Mortuza&show_icons=true&theme=nord&count_private=true&include_all_commits=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-Mortuza&layout=compact&theme=nord" />
-</p>
+### MediBrief-BD · Source-linked patient histories
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=S-Mortuza&theme=nord" width="100%" />
-</p>
+Our NLP team built a tool that condenses prescriptions and reports into a one-page history for a physician to review. My role covered document processing, fact extraction, and checking each summary claim against the text or image region it came from.
 
----
+### SouthStack IDE · Collaborative browser editor
 
-### 📂 Featured Project
-#### **[Pet Adoption & Veterinary Care System](https://github.com/S-Mortuza)**
-> A data-driven platform focused on seamless pet management and veterinary coordination.
-- **Backend Architecture:** Implemented a relational schema with **3NF Normalization** to ensure data integrity.
-- **Optimization:** Leveraged complex SQL subqueries and joins to optimize search and matching algorithms.
-- **Roadmap:** Integrating **SHAP/LIME** for predictive health analytics.
+I led system design for a team-built IDE that combines real-time editing over WebRTC, Python execution in the browser with Pyodide, and local or cloud AI assistance.
 
----
+[Repository and architecture](https://github.com/S-Mortuza/SouthStack-IDE)
 
-### 📫 Let's Connect
-<p align="left">
-  <a href="mailto:sayeedmortuza50@gmail.com"><img src="https://img.shields.io/badge/Email-sayeedmortuza50@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Professional-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
+## Current research
 
-<br />
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=nord" />
-</p>
-
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=S-Mortuza&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+For my undergraduate thesis, *Clearing the Way without V2X*, our three-person team is studying how an ambulance can identify a specific driver in dense traffic and give an unambiguous instruction in Bangla. Our pilot includes 77 videos from 15 areas of Dhaka, with 150 frames annotated in CVAT.
